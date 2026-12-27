@@ -1,0 +1,13 @@
+[Unit]
+Description=Two Tier Flask Application
+After=network.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/two-tier-app
+Environment="PATH=/home/ubuntu/two-tier-app/venv/bin"
+ExecStart=/home/ubuntu/two-tier-app/venv/bin/gunicorn --workers 2 --bind 127.0.0.1:5000 app:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
