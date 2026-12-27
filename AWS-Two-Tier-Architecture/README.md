@@ -98,21 +98,36 @@ Expected response:
 - Do not expose Flask/Gunicorn port 5000 publicly; it should bind to `127.0.0.1`.
 - Do not commit private keys, passwords, AWS credentials, `.env` files, or other secrets.
 
-## Screenshots
 
-Add your own AWS console and deployment screenshots to the `screenshots/` directory. Suggested filenames:
+## 📸 Project Screenshots
 
-1. `01-vpc.png`
-2. `02-subnets.png`
-3. `03-internet-gateway.png`
-4. `04-route-tables.png`
-5. `05-security-groups.png`
-6. `06-ec2-instance.png`
-7. `07-terminal-setup.png`
-8. `08-terminal-flask.png`
-9. `09-website.png`
+### 1. AWS VPC
+![VPC](screenshots/01-vpc.png)
 
-Only include screenshots with sensitive values hidden where appropriate. Avoid exposing access keys, private keys, passwords, account IDs, or unnecessary public IP details.
+### 2. Subnets
+![Subnets](screenshots/02-subnets.png)
+
+### 3. Internet Gateway
+![Internet Gateway](screenshots/03-internet-gateway.png)
+
+### 4. Route Tables
+![Route Tables](screenshots/04-route-tables.png)
+
+### 5. Security Groups
+![Security Groups](screenshots/05-security-groups.png)
+
+### 6. EC2 Instance
+![EC2 Instance](screenshots/06-ec2-instance.png)
+
+### 7. Terminal Setup
+![Terminal Setup](screenshots/07-terminal-setup.png)
+
+### 8. Flask Application Terminal
+![Flask Terminal](screenshots/08-terminal-flask.png)
+
+### 9. Deployed Website
+![Deployed Website](screenshots/09-website.png)
+
 
 ## License
 
